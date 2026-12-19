@@ -1,4 +1,4 @@
-# Compiled native interfaces
+# NativeCascade
 
 A project exploring native interfaces written in HTML and CSS.
 
