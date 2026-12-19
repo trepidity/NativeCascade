@@ -12,7 +12,7 @@ Prefix `PRJ`. Project goals and platform choices.
 
 | ID | Title | Status | Summary |
 | --- | --- | --- | --- |
-| [PRJ-ADR-001](decisions/adr-001-native-rust.md) | Use Rust for native execution | proposed | The owner requested Rust for the native interface. |
+| [PRJ-ADR-001](decisions/adr-001-native-rust.md) | Should the framework be specific to Rust? | proposed | The choice of compiler targets remains open. |
 
 ## Specifications
 

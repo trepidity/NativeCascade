@@ -1,4 +1,4 @@
-# Ruste UI
+# Compiled native interfaces
 
 A project exploring native interfaces written in HTML and CSS.
 
